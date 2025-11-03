@@ -1,0 +1,64 @@
+.pricing-container {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: white;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 800px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pricing-container h1 {
+    font-size: 2rem;
+    color: #333;
+  }
+  
+  .pricing-container h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .pricing-container p {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 2rem;
+  }
+  
+  .plan-selection {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .plan-btn {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+  
+  .monthly-btn {
+    background-color: #e0e0e0;
+    color: #333;
+  }
+  
+  .yearly-btn {
+    background-color: #00bfa5;
+    color: white;
+    position: relative;
+  }
+  
+  .save-badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #ffd700;
+    color: #333;
+    font-size: 0.8rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 50px;
+  }
+  
